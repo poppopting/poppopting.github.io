@@ -64,12 +64,15 @@ ninja.data = [{
           section: "News",},{id: "news-our-work-on-hyperparameter-search-for-tree-based-linear-methods-in-extreme-multi-label-text-classification-has-been-accepted-for-presentation-at-the-cikm-2026-applied-research-track",
           title: 'Our work on hyperparameter search for tree based linear methods in extreme multi-label...',
           description: "",
+          section: "News",},{id: "news-i-m-excited-to-share-that-i-ve-started-my-ph-d-in-computer-science-at-ucla",
+          title: 'I’m excited to share that I’ve started my Ph.D. in Computer Science at...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%61%6E%64%79%6E%67%65%77%63%7A%32%64@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%6B%75%61%6E%74%69%6E%67%63%68%65%6E@%63%73.%75%63%6C%61.%65%64%75", "_blank");
         },
       },{
         id: 'social-github',
