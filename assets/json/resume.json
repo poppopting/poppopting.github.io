@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Kuan-Ting Chen",
-    "Current Position": "Research Engineer",
-    "email": "andyngewcz2d@gmail.com",
+    "Current Position": "First-year Ph.D. Student in Computer Science at UCLA",
+    "email": "kuantingchen@cs.ucla.edu",
     "url": "https://poppopting.github.io/",
     "location": {
-      "countryCode": "UAE",
-      "region": "Abu Dhabi"
+      "countryCode": "US",
+      "region": "Los Angeles, California"
     },
     "profiles": [
       {
@@ -18,14 +18,19 @@
   },
   "work": [
     {
-      "name": "Mohamed Bin Zayed University of Artificial Intelligence",
+      "name": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) & National Taiwan University (NTU)",
       "position": "Research Engineer",
-      "location": "Abu Dhabi, UAE",
+      "location": "Abu Dhabi, UAE / Taipei, Taiwan",
       "url": "https://mbzuai.ac.ae/",
       "startDate": "2024-06-01",
-      "endDate": "Now",
+      "endDate": "2026-08-31",
       "summary": "Conducting research on extreme multi-label classification and efficient machine learning. Focused on accelerating LLM inference and enabling sparse computation for large-scale models.",
-      "highlights": ["Extreme Multi-Label Classification", "Efficient Machine Learning", "Sparse Operation"]
+      "highlights": [
+        "Advisor: <a href=\"https://www.csie.ntu.edu.tw/~cjlin/\">Professor Chih-Jen Lin</a>",
+        "Extreme Multi-Label Classification",
+        "Efficient Machine Learning",
+        "Sparse Operation"
+      ]
     },
     {
       "name": "Yahoo Inc.",
@@ -47,6 +52,19 @@
     }
   ],
   "education": [
+    {
+      "institution": "University of California, Los Angeles (UCLA)",
+      "location": "Los Angeles, CA, United States",
+      "url": "https://www.ucla.edu/",
+      "area": "Computer Science",
+      "studyType": "Ph.D.",
+      "startDate": "2026-09-01",
+      "endDate": "Present",
+      "courses": [
+        "Advisor: <a href=\"https://web.cs.ucla.edu/~chohsieh/\">Professor Cho-Jui Hsieh</a>",
+        "Research interests: post-training of LLMs and diffusion models; optimization for text-to-image diffusion model training; efficient machine learning."
+      ]
+    },
     {
       "institution": "National Chengchi University",
       "location": "Taipei, Taiwan",

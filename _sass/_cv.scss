@@ -52,6 +52,25 @@ i.iconlocation {
   font-size: 0.8rem;
 }
 
+.cv .work-entry .date-column,
+.cv .education-entry .date-column {
+  .table-cv {
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .badge {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+
+  .location {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
 i.iconinstitution {
   color: var(--global-theme-color);
   font-size: 0.95rem;
